@@ -1,0 +1,12 @@
+{
+  "name": "online-kitap-not-paylasim",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "cd server && node index.js",
+    "build": "npm install && cd client && npm install && npm run build && cd ../server && npm install"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {}
+}
